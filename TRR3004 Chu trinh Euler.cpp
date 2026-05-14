@@ -22,6 +22,9 @@ void DFS(int u, int b[105][105]) {
 }
 
 int main() {
+  // QUAN TRONG: Cau nay co 1 gia dinh la neu do thi khong lien thong (lien
+  // thong yeu) thi khong la Euler hay nua Euler, phai kiem tra tinh chat nay
+  // truoc
   freopen("CT.INP", "r", stdin);
   freopen("CT.OUT", "w", stdout);
 
